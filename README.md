@@ -2,7 +2,7 @@
 
 This is an unofficial Typst port of the dbta thesis template:
 https://git.tu-berlin.de/dbta/templates/Thesis_template
-Converted with assistance from Claude Code.
+Converted with assistance from Claude Code and Pandoc.
 Original copyright © 2022 dbta / Templates and Websites.
 The original template is licensed under the BSD 2-Clause License.
 This project is not an official TU Berlin template or endorsed by TU Berlin.
